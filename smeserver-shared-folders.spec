@@ -6,7 +6,7 @@ Summary: sme server shared folders module
 %define name smeserver-shared-folders
 Name: %{name}
 %define version 11.0.0
-%define release 10
+%define release 11
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -33,6 +33,9 @@ This module allows you to create network shares
 with more flexibility than ibays as it supports ACLs
 
 %changelog
+* Wed Dec 09 2026 Brian Read <brianr@koozali.org> 11.0.0-11.sme
+- Use no-paging TableSortNoPaging for users permissions table [SME: 13898]
+
 * Thu Nov 26 2026 Brian Read <brianr@koozali.org> 11.0.0-10.sme
 - Add in po files [SME: 13867]
 

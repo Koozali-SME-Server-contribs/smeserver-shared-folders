@@ -66,7 +66,7 @@
 			</tbody>
 		</table>
 
-		<br /><table class="sme-border TableSort sme-table tabl3 ">
+		<br /><table class="sme-border TableSortNoPaging sme-table tabl3 ">
 			<thead class='tabl2'>
 				<tr table-head-row>
 					<th class='sme-border table-head-col table-head-col-Groups '><%=l('sf_Users')%></th>
